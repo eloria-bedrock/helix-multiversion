@@ -3,7 +3,7 @@ package multiversion_test
 import (
 	"testing"
 
-	multiversion "github.com/unnamed-things/helix-multiversion"
+	multiversion "github.com/eloria-bedrock/helix-multiversion"
 )
 
 func TestProtocols(t *testing.T) {

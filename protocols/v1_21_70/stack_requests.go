@@ -2,7 +2,7 @@ package v1_21_70
 
 import (
 	"fmt"
-	"github.com/unnamed-things/helix-multiversion/internal/packetio"
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetio"
 
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"

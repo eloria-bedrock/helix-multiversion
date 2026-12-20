@@ -7,8 +7,8 @@ import (
 	_ "embed"
 	"fmt"
 
+	v748 "github.com/eloria-bedrock/helix-multiversion/data/v748"
 	"github.com/helix-bedrock/protocol/nbt"
-	v748 "github.com/unnamed-things/helix-multiversion/data/v748"
 )
 
 var (

@@ -1,10 +1,10 @@
 package v1_20_70
 
 import (
+	"github.com/eloria-bedrock/helix-multiversion/internal/legacy"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/nbt"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/internal/legacy"
 )
 
 func marshalAgentAction662(io *wireIO, raw packet.Packet) {

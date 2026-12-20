@@ -3,9 +3,9 @@ package v1_20_70
 import (
 	"maps"
 
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 func mapInventoryTransaction(pk *packet.InventoryTransaction, items *mapping.ItemMapper, blocks *mapping.BlockMapper, direction mappingDirection) (*packet.InventoryTransaction, bool) {

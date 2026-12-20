@@ -8,13 +8,13 @@ import (
 	"testing"
 
 	"github.com/df-mc/worldupgrader/blockupgrader"
+	multiversion "github.com/eloria-bedrock/helix-multiversion"
+	native "github.com/eloria-bedrock/helix-multiversion/data/v2225"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/go-gl/mathgl/mgl32"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
 	"github.com/helix-bedrock/protocol/version"
-	multiversion "github.com/unnamed-things/helix-multiversion"
-	native "github.com/unnamed-things/helix-multiversion/data/v2225"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 // Use real common block states with deliberately different native IDs. In

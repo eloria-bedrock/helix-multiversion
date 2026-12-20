@@ -1,6 +1,6 @@
 package modern
 
-import "github.com/unnamed-things/helix-multiversion/mapping"
+import "github.com/eloria-bedrock/helix-multiversion/mapping"
 
 type Gameplay struct{ runtime *runtimeData }
 

@@ -3,7 +3,7 @@ package v1_21_50
 import (
 	"bytes"
 	"encoding/hex"
-	"github.com/unnamed-things/helix-multiversion/internal/legacy"
+	"github.com/eloria-bedrock/helix-multiversion/internal/legacy"
 	"image/color"
 	"os"
 	"os/exec"

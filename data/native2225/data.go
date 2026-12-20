@@ -8,9 +8,9 @@ import (
 	"encoding/json"
 	"fmt"
 
+	format "github.com/eloria-bedrock/helix-multiversion/internal/native2225"
 	"github.com/helix-bedrock/protocol/nbt"
 	"github.com/helix-bedrock/protocol/packet"
-	format "github.com/unnamed-things/helix-multiversion/internal/native2225"
 )
 
 //go:embed *.nbt item_tags.json

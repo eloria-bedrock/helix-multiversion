@@ -1,9 +1,9 @@
 package v1_20_40
 
 import (
+	"github.com/eloria-bedrock/helix-multiversion/internal/legacy"
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetio"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/internal/legacy"
-	"github.com/unnamed-things/helix-multiversion/internal/packetio"
 )
 
 var packetMarshals = map[uint32]packetMarshal{

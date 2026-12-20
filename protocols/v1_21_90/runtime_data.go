@@ -6,9 +6,9 @@ import (
 	"sync"
 
 	"github.com/df-mc/worldupgrader/itemupgrader"
+	v818 "github.com/eloria-bedrock/helix-multiversion/data/v818"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
-	v818 "github.com/unnamed-things/helix-multiversion/data/v818"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 type runtimeData struct {

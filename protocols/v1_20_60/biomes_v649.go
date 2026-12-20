@@ -1,8 +1,8 @@
 package v1_20_60
 
 import (
+	v649 "github.com/eloria-bedrock/helix-multiversion/data/v649"
 	"github.com/helix-bedrock/protocol/packet"
-	v649 "github.com/unnamed-things/helix-multiversion/data/v649"
 )
 
 func marshalBiomeDefinitionList(io *wireIO, _ packet.Packet) {

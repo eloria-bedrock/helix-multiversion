@@ -3,8 +3,8 @@ package v1_26_20
 import (
 	"bytes"
 	"encoding/hex"
-	"github.com/unnamed-things/helix-multiversion/internal/legacy"
-	"github.com/unnamed-things/helix-multiversion/protocols/v1_26_45"
+	"github.com/eloria-bedrock/helix-multiversion/internal/legacy"
+	"github.com/eloria-bedrock/helix-multiversion/protocols/v1_26_45"
 	"image/color"
 	"os"
 	"os/exec"

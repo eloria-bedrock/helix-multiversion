@@ -1,8 +1,8 @@
 package v1_16_100
 
 import (
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetio"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/internal/packetio"
 )
 
 var packetMarshals = map[uint32]packetMarshal{

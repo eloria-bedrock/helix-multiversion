@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"sync"
 
+	v2193 "github.com/eloria-bedrock/helix-multiversion/data/v2193"
+	v2225 "github.com/eloria-bedrock/helix-multiversion/data/v2225"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
-	v2193 "github.com/unnamed-things/helix-multiversion/data/v2193"
-	v2225 "github.com/unnamed-things/helix-multiversion/data/v2225"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 type runtimeData struct {

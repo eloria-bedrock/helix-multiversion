@@ -3,14 +3,14 @@
 package v1_26_50
 
 import (
+	v2193 "github.com/eloria-bedrock/helix-multiversion/data/v2193"
+	"github.com/eloria-bedrock/helix-multiversion/internal/legacy"
+	"github.com/eloria-bedrock/helix-multiversion/internal/modern"
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetio"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
 	"github.com/helix-bedrock/protocol/version"
-	v2193 "github.com/unnamed-things/helix-multiversion/data/v2193"
-	"github.com/unnamed-things/helix-multiversion/internal/legacy"
-	"github.com/unnamed-things/helix-multiversion/internal/modern"
-	"github.com/unnamed-things/helix-multiversion/internal/packetio"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 	"strings"
 )
 

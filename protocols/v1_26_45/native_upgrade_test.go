@@ -6,10 +6,10 @@ import (
 	"reflect"
 	"testing"
 
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/go-gl/mathgl/mgl32"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 func TestStackRequestMapsAfterReadingTheTargetRuntimeID(t *testing.T) {

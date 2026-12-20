@@ -6,11 +6,11 @@ import (
 	"slices"
 	"sync"
 
+	"github.com/eloria-bedrock/helix-multiversion/chunkconv"
+	"github.com/eloria-bedrock/helix-multiversion/internal/legacy"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
 	"github.com/helix-bedrock/protocol/version"
-	"github.com/unnamed-things/helix-multiversion/chunkconv"
-	"github.com/unnamed-things/helix-multiversion/internal/legacy"
 )
 
 type lazyProtocol struct {

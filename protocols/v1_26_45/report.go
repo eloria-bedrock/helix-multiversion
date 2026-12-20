@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/unnamed-things/helix-multiversion/mapping"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 )
 
 type fallbackProperty struct {

@@ -4,10 +4,10 @@ import (
 	"testing"
 
 	"github.com/df-mc/worldupgrader/blockupgrader"
+	v486data "github.com/eloria-bedrock/helix-multiversion/data/v486"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
-	v486data "github.com/unnamed-things/helix-multiversion/data/v486"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 type blockItemTestRegistry struct {

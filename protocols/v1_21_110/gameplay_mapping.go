@@ -1,11 +1,11 @@
 package v1_21_110
 
 import (
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetconv"
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
 	"github.com/helix-bedrock/protocol/version"
-	"github.com/unnamed-things/helix-multiversion/internal/packetconv"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 type mappingDirection uint8

@@ -4,8 +4,8 @@ import (
 	"reflect"
 	"testing"
 
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 func TestIronGolemSpawnEggRoundTrip(t *testing.T) {

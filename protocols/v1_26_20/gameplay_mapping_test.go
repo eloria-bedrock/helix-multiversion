@@ -4,9 +4,9 @@ import (
 	"reflect"
 	"testing"
 
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 type mappingTestRegistry struct {

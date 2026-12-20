@@ -5,11 +5,11 @@ import (
 	"fmt"
 	"strings"
 
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetconv"
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetio"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/nbt"
 	"github.com/helix-bedrock/protocol/packet"
-	"github.com/unnamed-things/helix-multiversion/internal/packetconv"
-	"github.com/unnamed-things/helix-multiversion/internal/packetio"
 )
 
 func marshalStartGame(io protocol.IO, raw packet.Packet, reading bool) {

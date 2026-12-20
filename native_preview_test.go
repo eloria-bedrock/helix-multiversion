@@ -2,10 +2,10 @@ package multiversion_test
 
 import (
 	"bytes"
+	multiversion "github.com/eloria-bedrock/helix-multiversion"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/packet"
 	"github.com/helix-bedrock/protocol/version"
-	multiversion "github.com/unnamed-things/helix-multiversion"
 	"testing"
 )
 

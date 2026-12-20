@@ -1,4 +1,4 @@
-module github.com/unnamed-things/helix-multiversion
+module github.com/eloria-bedrock/helix-multiversion
 
 go 1.26.5
 
@@ -18,4 +18,4 @@ require (
 
 replace github.com/sandertv/gophertunnel => github.com/SovaMC/gophertunnel v1.57.1-0.20261116201941-8fd5b79ce0ce
 
-replace github.com/helix-bedrock/protocol => github.com/unnamed-things/helix-protocol v0.0.0-20261209084823-385a34c5b6e7
+replace github.com/helix-bedrock/protocol => github.com/eloria-bedrock/helix-protocol v0.0.0-20261209084823-385a34c5b6e7

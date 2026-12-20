@@ -2,8 +2,8 @@ package v1_20_0
 
 import (
 	"fmt"
-	"github.com/unnamed-things/helix-multiversion/internal/packetio"
-	"github.com/unnamed-things/helix-multiversion/protocols/v1_26_45"
+	"github.com/eloria-bedrock/helix-multiversion/internal/packetio"
+	"github.com/eloria-bedrock/helix-multiversion/protocols/v1_26_45"
 	"image/color"
 	"reflect"
 	"sort"

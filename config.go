@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"maps"
 
+	"github.com/eloria-bedrock/helix-multiversion/mapping"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/version"
-	"github.com/unnamed-things/helix-multiversion/mapping"
 )
 
 // Config selects historical adapters and connects Helix hash-encoded chunks

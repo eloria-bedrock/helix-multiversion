@@ -9,13 +9,13 @@ import (
 	"slices"
 	"testing"
 
+	data "github.com/eloria-bedrock/helix-multiversion/data/native2225"
+	legacy "github.com/eloria-bedrock/helix-multiversion/data/v1001"
+	format "github.com/eloria-bedrock/helix-multiversion/internal/native2225"
 	"github.com/helix-bedrock/protocol"
 	"github.com/helix-bedrock/protocol/nbt"
 	"github.com/helix-bedrock/protocol/packet"
 	"github.com/helix-bedrock/protocol/version"
-	data "github.com/unnamed-things/helix-multiversion/data/native2225"
-	legacy "github.com/unnamed-things/helix-multiversion/data/v1001"
-	format "github.com/unnamed-things/helix-multiversion/internal/native2225"
 )
 
 func TestNormalizedFilesIntegrity(t *testing.T) {
